@@ -1,1 +1,15 @@
-# https-github.com-Bhushanvk23
+# 💫 About Me:
+## 👋 About Me<br>Hi! I'm Bhushan, a Computer Engineering graduate (2026) based in Pune, India, passionate about Data Analytics and turning raw data into meaningful business insights.<br><br>📊 I'm an aspiring Data Analyst with hands-on experience in:<br><br>* **Python:** Pandas, NumPy, Matplotlib, Seaborn, Data Cleaning, Exploratory Data Analysis (EDA)<br>* **SQL:** Data Querying, Joins, Aggregations, Data Analysis<br>* **Power BI:** Interactive Dashboards, Data Modeling, DAX, Data Visualization<br>* **Excel:** Pivot Tables, VLOOKUP, Data Cleaning, Charts, Dashboards<br>* **Statistics:** Descriptive Statistics, Correlation, Data Interpretation<br><br>## 🚀 Projects<br><br>* **Banking Data Analysis (Power BI):** Interactive dashboard covering customers and KYC, accounts and transactions, and loans and payments<br>* **Supply Chain Analysis:** Analysis of delivery performance and bottlenecks<br>* **E-commerce Data Analysis (Python):** Data cleaning, EDA, and insight generation<br>* **Healthcare Data Analysis (Excel):** Built a dashboard of patient admissions, treatment costs, and department performance<br><br>📧 mrbhushan23@gmail.com<br>💼 [LinkedIn](https://www.linkedin.com/in/bhushanvk23)
+
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/bhushanvk23) 
+
+# 💻 Tech Stack:
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Bhushanvk23&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Bhushanvk23&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Bhushanvk23&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
